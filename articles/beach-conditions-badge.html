@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Free Port Aransas Beach Conditions Widget for Your Website</title>
+    <meta name="description" content="Add a free, embeddable Port Aransas beach conditions badge to your website. Live water temperature, air temperature, wind, surf, and tide data from NOAA stations, with no signup or API key required.">
+    <link rel="stylesheet" href="../css/style.css">
+</head>
+<body>
+
+<header>
+    <h1>Free Port Aransas Beach Conditions Widget for Your Website</h1>
+    <p>Add live beach data to your site in under a minute with a free embeddable badge</p>
+</header>
+
+<nav class="site-nav">
+    <a href="../index.html">Home</a>
+</nav>
+
+<div class="container">
+
+    <div class="article-meta">
+        <span>Last reviewed: December 2026</span>
+    </div>
+
+    <p>If you run a website connected to Port Aransas, whether it is a fishing guide business, a vacation rental listing, a restaurant, a local blog, or a tourism directory, there is a free widget you can drop onto your pages that shows live beach conditions. It pulls data directly from NOAA weather stations and updates automatically, so there is nothing to maintain on your end.</p>
+
+    <p>The widget is offered by <a href="https://beachedinn.com" target="_blank" rel="noopener">Beached Inn</a>, a vacation rental home at Cinnamon Shore, and it is genuinely free. No API key, no signup, no tracking scripts on your visitors. You copy a snippet of HTML, paste it into your page, and it works.</p>
+
+    <p>Here is everything you need to know about the widget, what data it shows, how to install it, and how to pick the right version for your site.</p>
+
+    <h2>What the Badge Shows</h2>
+
+    <p>The beach conditions badge displays five pieces of live data in a compact, readable format:</p>
+
+    <ul>
+        <li><strong>Water temperature</strong> from NOAA station 8775237 in the Port Aransas ship channel, or NDBC buoy 42020 when available</li>
+        <li><strong>Air temperature</strong> from NOAA station KRAS at Mustang Beach Airport</li>
+        <li><strong>Wind speed and direction</strong> from the same KRAS station</li>
+        <li><strong>Surf and wave height</strong> from NDBC buoy 42020, when the buoy is reporting</li>
+        <li><strong>Next tide</strong> from NOAA station 8775870 at Bob Hall Pier, showing whether the next change is a high or low and when it happens</li>
+    </ul>
+
+    <p>It also displays a conditions label at the top: Calm, Moderate, or Rough. This is calculated from the wind speed and surf data, not from the official beach patrol flags. The widget makes this clear, and visitors should always check the posted lifeguard flags before entering the water.</p>
+
+    <div class="tip-box">
+        <strong>Important note:</strong> The water temperature reading comes from the ship channel or an offshore buoy, not from the beach surf line. The actual temperature where you are standing in the water may be a degree or two different. Surf data depends on NDBC buoy 42020, which goes offline periodically for maintenance. When the buoy is down, the surf field shows as unavailable.
+    </div>
+
+    <h2>Widget Variants</h2>
+
+    <p>The badge comes in four versions built from two options: theme (light or dark) and size (standard or compact).</p>
+
+    <h3>Light Theme, Standard Size</h3>
+
+    <p>This is the default version. It measures 320 by 170 pixels and works well in a sidebar, a blog post, or a landing page section. The iframe snippet is 340 by 180 pixels to give a small buffer. The light background works on most website designs without looking out of place.</p>
+
+    <h3>Light Theme, Compact Size</h3>
+
+    <p>A smaller version at 260 by 120 pixels, designed for tighter spaces like a narrow sidebar column, a footer area, or a mobile-first layout where screen space is limited. The iframe snippet is 280 by 130 pixels.</p>
+
+    <h3>Dark Theme, Standard Size</h3>
+
+    <p>Same data and dimensions as the light standard, but with a dark background and light text. This version works better on websites with a dark color scheme, a navy or charcoal header, or any page where a white widget would clash.</p>
+
+    <h3>Dark Theme, Compact Size</h3>
+
+    <p>The smallest dark version at 260 by 120 pixels. Good for dark-themed sidebars and compact placements.</p>
+
+    <p>All four versions are responsive and fit within a 340-pixel mobile column. They scale down in narrower containers without breaking the layout.</p>
+
+    <h2>How to Install the Widget</h2>
+
+    <p>Installation takes about 30 seconds. Here is the process:</p>
+
+    <p>Go to the <a href="https://beachedinn.com/embed-beach-conditions-badge" target="_blank" rel="noopener">beach conditions badge page</a> on beachedinn.com. Scroll to the variant you want. Click the "Copy snippet" button under that version. Paste the copied HTML into your website wherever you want the badge to appear.</p>
+
+    <p>The snippet is a standard iframe tag with lazy loading enabled. It looks something like this:</p>
+
+    <div class="highlight-box">
+        <p>The embed code is a simple iframe with <code>loading="lazy"</code>, a title attribute for accessibility, and <code>max-width:100%</code> for responsive behavior. Below the iframe is a small credit line linking back to beachedinn.com. That credit link is the only thing the widget asks for in return.</p>
+    </div>
+
+    <p>If you are using a CMS like WordPress, Squarespace, or Wix, paste the snippet into a custom HTML block or embed block. Most modern website builders support this. If you are hand-coding your site, paste it directly into your HTML where you want it to render.</p>
+
+    <h2>Theme and Size Parameters</h2>
+
+    <p>The widget URL accepts query parameters to control the appearance:</p>
+
+    <ul>
+        <li>Default (no parameters): light theme, standard size</li>
+        <li><code>?size=compact</code>: light theme, compact size</li>
+        <li><code>?theme=dark</code>: dark theme, standard size</li>
+        <li><code>?theme=dark&size=compact</code>: dark theme, compact size</li>
+    </ul>
+
+    <p>These parameters are already set in the snippets you copy from the badge page, so you do not need to modify anything unless you want to switch variants after pasting.</p>
+
+    <h2>Data Refresh and Performance</h2>
+
+    <p>The widget auto-refreshes every six hours using a meta refresh tag. This means the data stays reasonably current without hammering your page with constant requests. The refresh interval is built into the widget itself, so there is nothing to configure.</p>
+
+    <p>Because the widget uses an iframe with lazy loading, it does not load until it scrolls into view. This minimizes the performance impact on your page, especially if the badge is placed below the fold. That said, iframes do consume some browser resources, so keep this in mind if you are placing multiple embeds on the same page.</p>
+
+    <h2>Privacy and Tracking</h2>
+
+    <p>The widget does not set cookies, does not use analytics scripts, does not fingerprint visitors, and does not track anyone. This is a straightforward data display, not an advertising or tracking tool. If you are running a site that needs to comply with GDPR or similar privacy regulations, the widget should not create any additional compliance burden.</p>
+
+    <h2>Who Should Use This Widget</h2>
+
+    <p>The badge is designed for anyone with a website connected to Port Aransas tourism or outdoor activities. Some examples of where it fits naturally:</p>
+
+    <ul>
+        <li><strong>Fishing guide websites:</strong> Show clients the current conditions right on your booking page so they know what to expect before their charter</li>
+        <li><strong>Vacation rental listings:</strong> Add real-time beach data to your property page. Guests checking conditions before they book or while they are staying with you will find it useful. If you manage <a href="https://beachedinn.com/port-aransas-rentals" target="_blank" rel="noopener">Port Aransas vacation rentals</a>, adding live conditions data to your listing page gives potential guests one more reason to book</li>
+        <li><strong>Restaurant and bar websites:</strong> Waterfront restaurants can show guests what the beach looks like right now, which helps with walk-in traffic on nice days</li>
+        <li><strong>Local blogs and tourism sites:</strong> Add a conditions widget to your Port Aransas content to give readers live data alongside your articles and guides</li>
+        <li><strong>Wedding and event planner sites:</strong> Beach weddings in Port Aransas depend on weather. A conditions badge helps couples and planners monitor conditions leading up to the event</li>
+    </ul>
+
+    <h2>Using the JSON Feed Instead</h2>
+
+    <p>If you want the raw data without the visual badge, Beached Inn also offers a JSON feed at <code>/api/beach-conditions</code> with permissive CORS headers. This lets developers pull the same NOAA data into their own custom displays, apps, or dashboards without using the iframe widget.</p>
+
+    <p>The JSON feed returns the same data points: water temperature, air temperature, wind, surf, and tides. It is unbranded, so you can style and present the data however you want. This is the better option if you need deeper customization or want to integrate beach conditions into a larger application.</p>
+
+    <h2>AMP Compatibility</h2>
+
+    <p>If your website uses Google AMP (Accelerated Mobile Pages), the standard iframe embed will not work because AMP restricts regular iframe tags. Instead, use the <code>&lt;amp-iframe&gt;</code> component with the appropriate sandbox and height attributes. The page must be served over HTTPS for AMP iframes to load. The widget URL itself is already HTTPS, so no changes are needed on that end.</p>
+
+    <h2>Terms of Use</h2>
+
+    <p>The widget is free to use on any website. The only requirement is keeping the small credit line that links back to beachedinn.com. This attribution link is included in every snippet you copy from the badge page. Removing it or hiding the iframe while keeping the data would violate the implicit terms of free use.</p>
+
+    <p>If abuse becomes a problem, the page notes that a CSP frame-ancestors check may be added in the future to restrict which domains can embed the widget. For now, it is open to everyone.</p>
+
+    <h2>The Full Beach Conditions Page</h2>
+
+    <p>The embeddable badge is a compact summary. If you or your visitors want more detail, the full <a href="https://beachedinn.com/beach-conditions" target="_blank" rel="noopener">Port Aransas beach conditions page</a> on beachedinn.com includes the 4-period NWS forecast, a complete daily tide schedule, a beach patrol flag color guide with explanations, water color and clarity forecasts, and full source attribution for every data point.</p>
+
+    <p>You can link to the full page alongside the badge to give visitors access to the deeper data when they want it.</p>
+
+    <h2>Frequently Asked Questions</h2>
+
+    <h3>Is the widget really free?</h3>
+    <p>Yes. No signup, no API key, no payment. The only thing it asks for is keeping the small credit link to beachedinn.com in the embed snippet.</p>
+
+    <h3>Can I customize the colors or layout?</h3>
+    <p>The widget offers two themes (light and dark) and two sizes (standard and compact). Beyond that, visual customization is not available through the iframe embed. If you need a custom look, use the JSON feed at <code>/api/beach-conditions</code> and build your own display.</p>
+
+    <h3>How accurate is the data?</h3>
+    <p>The data comes directly from NOAA weather stations and buoys. Water temperature is measured in the ship channel or offshore, not at the surf line. Surf height depends on buoy 42020, which can go offline. Tides are predictions, not observed levels. The conditions label (Calm, Moderate, Rough) is informational and should not replace the official beach patrol flags.</p>
+
+    <h3>Does the widget slow down my site?</h3>
+    <p>The lazy loading attribute means the iframe does not load until it enters the viewport. This minimizes the impact on initial page load. Once loaded, it uses standard browser resources for rendering the iframe content. For most sites, the performance impact is negligible.</p>
+
+    <h3>Will it work on WordPress?</h3>
+    <p>Yes. Use a Custom HTML block in the WordPress block editor and paste the snippet. It works in Elementor, Divi, and other page builders too, using their HTML or embed widgets.</p>
+
+    <h3>Will it work on Squarespace or Wix?</h3>
+    <p>Yes. Both platforms support custom HTML embed blocks. Add one where you want the badge and paste the snippet.</p>
+
+    <h3>Can I put it in an email newsletter?</h3>
+    <p>Most email clients do not support iframes, so the widget will not render in email. You could screenshot the badge and link the image to the full beach conditions page instead.</p>
+
+    <h3>What happens if the NOAA buoy goes offline?</h3>
+    <p>The surf field will show as unavailable. The other data points (air temperature, water temperature, wind, and tides) come from separate stations and will continue displaying normally.</p>
+
+    <h3>Can I embed it on multiple pages?</h3>
+    <p>Yes. There is no limit on how many pages you place the widget on. Each instance loads independently.</p>
+
+    <h2>More Guides</h2>
+
+    <ul>
+        <li><a href="https://beachedinn.com/beach-conditions" target="_blank" rel="noopener">Port Aransas Beach Conditions (Full Page)</a></li>
+        <li><a href="https://beachedinn.com/tides" target="_blank" rel="noopener">Port Aransas Tide Chart</a></li>
+        <li><a href="https://beachedinn.com/port-aransas-water-quality" target="_blank" rel="noopener">Port Aransas Water Quality</a></li>
+        <li><a href="https://beachedinn.com/best-time-to-visit-port-aransas" target="_blank" rel="noopener">Best Time to Visit Port Aransas</a></li>
+        <li><a href="https://beachedinn.com/jellyfish-port-aransas" target="_blank" rel="noopener">Jellyfish in Port Aransas</a></li>
+        <li><a href="https://beachedinn.com/sharks-port-aransas" target="_blank" rel="noopener">Sharks in Port Aransas</a></li>
+        <li><a href="https://beachedinn.com/port-aransas-rentals" target="_blank" rel="noopener">Port Aransas Vacation Rentals</a></li>
+        <li><a href="https://beachedinn.com/things-to-do-in-port-aransas" target="_blank" rel="noopener">Things to Do in Port Aransas</a></li>
+    </ul>
+
+</div>
+
+<footer>
+    <p>Port Aransas Travel Guide is a resource for visitors planning a trip to the Texas Gulf Coast. For accommodations, visit <a href="https://beachedinn.com" target="_blank" rel="noopener">beachedinn.com</a>.</p>
+</footer>
+
+</body>
+</html>
